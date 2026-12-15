@@ -7,3 +7,9 @@ Before any design, development, testing, maintenance or release work, retrieve t
 
 ## Applicability
 Apply shared design, development, testing, release, branding and documentation principles where relevant to this project. Home Assistant-specific requirements apply only to actual Home Assistant functionality or distribution; preserve platform and hardware-specific requirements.
+
+## Project-specific requirements and source documents
+
+Read these local documents alongside the central standards before starting relevant work. Retain approved project design and architecture; distinguish shipped behavior, approved scope, historical evidence and unapproved roadmap proposals. Where older notes conflict with newer approved decisions, follow the latest approved decision; resolve genuine conflicts with the owner. Do not replace project-specific requirements with generic design defaults.
+
+- Read [README.md](README.md) for the project's ESP32 electronics-development and reverse-engineering scope. No detailed project-specific development plan is checked into the default branch yet. Retrieve the owner's approved development brief before any implementation and retain hardware-specific requirements; do not assume the master HA UI rubric alone defines the project.
